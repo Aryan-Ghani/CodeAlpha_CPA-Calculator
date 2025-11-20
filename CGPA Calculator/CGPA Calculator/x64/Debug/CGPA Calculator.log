@@ -1,0 +1,10 @@
+﻿  mainfile.cpp
+C:\Users\HP\source\repos\CGPA Calculator\CGPA Calculator\mainfile.cpp(10,38): warning C4305: 'return': truncation from 'double' to 'float'
+C:\Users\HP\source\repos\CGPA Calculator\CGPA Calculator\mainfile.cpp(11,38): warning C4305: 'return': truncation from 'double' to 'float'
+C:\Users\HP\source\repos\CGPA Calculator\CGPA Calculator\mainfile.cpp(13,38): warning C4305: 'return': truncation from 'double' to 'float'
+C:\Users\HP\source\repos\CGPA Calculator\CGPA Calculator\mainfile.cpp(14,38): warning C4305: 'return': truncation from 'double' to 'float'
+C:\Users\HP\source\repos\CGPA Calculator\CGPA Calculator\mainfile.cpp(16,38): warning C4305: 'return': truncation from 'double' to 'float'
+C:\Users\HP\source\repos\CGPA Calculator\CGPA Calculator\mainfile.cpp(17,38): warning C4305: 'return': truncation from 'double' to 'float'
+C:\Users\HP\source\repos\CGPA Calculator\CGPA Calculator\mainfile.cpp(19,38): warning C4305: 'return': truncation from 'double' to 'float'
+C:\Users\HP\source\repos\CGPA Calculator\CGPA Calculator\mainfile.cpp(23,6): warning C4326: return type of 'main' should be 'int' instead of 'void'
+  CGPA Calculator.vcxproj -> C:\Users\HP\source\repos\CGPA Calculator\x64\Debug\CGPA Calculator.exe
