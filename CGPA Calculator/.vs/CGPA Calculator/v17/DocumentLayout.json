@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\HP\\source\\repos\\CGPA Calculator\\",
+  "WorkspaceRootPath": "C:\\Users\\HP\\OneDrive\\Desktop\\CodeAlpha_CPA-Calculator\\CGPA Calculator\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{67286FD9-9189-42C5-9068-8E77554452A5}|CGPA Calculator\\CGPA Calculator.vcxproj|C:\\Users\\HP\\source\\repos\\CGPA Calculator\\CGPA Calculator\\mainfile.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{67286FD9-9189-42C5-9068-8E77554452A5}|CGPA Calculator\\CGPA Calculator.vcxproj|C:\\Users\\HP\\OneDrive\\Desktop\\CodeAlpha_CPA-Calculator\\CGPA Calculator\\CGPA Calculator\\mainfile.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{67286FD9-9189-42C5-9068-8E77554452A5}|CGPA Calculator\\CGPA Calculator.vcxproj|solutionrelative:CGPA Calculator\\mainfile.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
@@ -20,11 +20,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "mainfile.cpp",
-              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\CGPA Calculator\\CGPA Calculator\\mainfile.cpp",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\CodeAlpha_CPA-Calculator\\CGPA Calculator\\CGPA Calculator\\mainfile.cpp",
               "RelativeDocumentMoniker": "CGPA Calculator\\mainfile.cpp",
-              "ToolTip": "C:\\Users\\HP\\source\\repos\\CGPA Calculator\\CGPA Calculator\\mainfile.cpp",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\CodeAlpha_CPA-Calculator\\CGPA Calculator\\CGPA Calculator\\mainfile.cpp",
               "RelativeToolTip": "CGPA Calculator\\mainfile.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAbAAAAAAAAAA==",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAG8AAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-11-07T06:54:30.537Z",
               "EditorCaption": ""
